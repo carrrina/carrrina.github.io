@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://acdeaconu.com/sitemap.xml
+Sitemap: https://ac-deaconu.com/sitemap.xml
